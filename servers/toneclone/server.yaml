@@ -1,0 +1,22 @@
+name: toneclone
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - writing
+    - email
+    - remote
+about:
+  title: ToneClone
+  description: Draft and review text in your own writing voice using your saved ToneClone personas.
+  icon: https://toneclone.ai/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.toneclone.ai/mcp
+oauth:
+  - provider: toneclone
+    secret: toneclone.personal_access_token
+    env: TONECLONE_PERSONAL_ACCESS_TOKEN
